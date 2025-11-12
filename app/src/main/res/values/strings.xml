@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Quiz</string>
+    <string name="results">Results</string>
+    <string name="score">Score: %1$s / %2$s</string>
+    <string name="skipped">Skipped: %1$s</string>
+    <string name="longest_streak">Longest streak: %1$s</string>
+    <string name="restart_quiz">Restart Quiz</string>
+    <string name="question">Question %1$s / %2$s</string>
+    <string name="streak">🔥 Streak %1$s</string>
+    <string name="skip">Skip</string>
+    <string name="loading_quiz">Loading Quiz</string>
+    <string name="dot">dot%1$s</string>
+    <string name="quiz">Quiz</string>
+    <string name="highest_streak">Highest Streak</string>
+    <string name="correct_answers">Correct Answers</string>
+    <string name="you_ve_completed_the_quiz_here_s_your_performance_summary">You\'ve completed the quiz. Here\'s your performance summary:</string>
+    <string name="congratulations">Congratulations!</string>
+    <string name="quiz_results">Quiz Results</string>
+    <string name="close">Close</string>
+    <string name="questions_streak_achieved">%1$s questions streak achieved !!</string>
+    <string name="question_of">Question %1$s of %2$s</string>
+</resources>
